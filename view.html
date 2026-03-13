@@ -1,0 +1,252 @@
+Yeh lijiye ek single HTML file jisme maine 3D animation banaya hai jo bilkul cool aur impressive hai. Isme maine **Three.js** library use ki hai jo 3D graphics ke liye best hai.
+
+Isme ye features hain:
+- 🎯 3D rotating Torus Knot shape
+- ✨ Glowing neon effect
+- 🌈 Color changing animation
+- 💫 Particle background
+- 🖱️ Mouse se interact kar sakte hain
+- 🌙 Dark atmospheric look
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cool 3D Animation</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            overflow: hidden;
+            background: #000;
+            font-family: 'Arial', sans-serif;
+        }
+
+        #canvas-container {
+            width: 100vw;
+            height: 100vh;
+            position: fixed;
+            top: 0;
+            left: 0;
+        }
+
+        .title {
+            position: absolute;
+            bottom: 30px;
+            left: 50%;
+            transform: translateX(-50%);
+            color: white;
+            font-size: 24px;
+            text-transform: uppercase;
+            letter-spacing: 8px;
+            text-shadow: 0 0 20px rgba(0, 255, 255, 0.8);
+            animation: glow 2s ease-in-out infinite alternate;
+            z-index: 100;
+        }
+
+        @keyframes glow {
+            from {
+                text-shadow: 0 0 10px #0ff, 0 0 20px #0ff, 0 0 30px #0ff;
+            }
+            to {
+                text-shadow: 0 0 20px #f0f, 0 0 30px #f0f, 0 0 40px #f0f;
+            }
+        }
+
+        .instructions {
+            position: absolute;
+            top: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            color: rgba(255, 255, 255, 0.5);
+            font-size: 14px;
+            letter-spacing: 2px;
+            z-index: 100;
+        }
+    </style>
+</head>
+<body>
+    <div id="canvas-container"></div>
+    <div class="instructions">MOVE YOUR MOUSE</div>
+    <div class="title">3D Animation</div>
+
+    <!-- Three.js Library -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    
+    <script>
+        // Scene setup
+        const scene = new THREE.Scene();
+        const camera = new THREE.PerspectiveCamera(75, window.innerWidth / window.innerHeight, 0.1, 1000);
+        const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
+        
+        renderer.setSize(window.innerWidth, window.innerHeight);
+        renderer.setPixelRatio(window.devicePixelRatio);
+        document.getElementById('canvas-container').appendChild(renderer.domElement);
+
+        // Camera position
+        camera.position.z = 5;
+
+        // Create main 3D object - Torus Knot
+        const geometry = new THREE.TorusKnotGeometry(1, 0.3, 128, 32);
+        const material = new THREE.MeshPhongMaterial({
+            color: 0x00ffff,
+            emissive: 0x111111,
+            specular: 0xffffff,
+            shininess: 100,
+            wireframe: false
+        });
+        
+        const torusKnot = new THREE.Mesh(geometry, material);
+        scene.add(torusKnot);
+
+        // Wireframe overlay
+        const wireframeMaterial = new THREE.MeshBasicMaterial({
+            color: 0xff00ff,
+            wireframe: true,
+            transparent: true,
+            opacity: 0.1
+        });
+        const wireframe = new THREE.Mesh(geometry.clone(), wireframeMaterial);
+        torusKnot.add(wireframe);
+
+        // Create particles
+        const particlesGeometry = new THREE.BufferGeometry();
+        const particlesCount = 2000;
+        const posArray = new Float32Array(particlesCount * 3);
+
+        for(let i = 0; i < particlesCount * 3; i++) {
+            posArray[i] = (Math.random() - 0.5) * 20;
+        }
+
+        particlesGeometry.setAttribute('position', new THREE.BufferAttribute(posArray, 3));
+
+        const particlesMaterial = new THREE.PointsMaterial({
+            size: 0.02,
+            color: 0x00ffff,
+            transparent: true,
+            opacity: 0.8
+        });
+
+        const particlesMesh = new THREE.Points(particlesGeometry, particlesMaterial);
+        scene.add(particlesMesh);
+
+        // Lights
+        const ambientLight = new THREE.AmbientLight(0x404040);
+        scene.add(ambientLight);
+
+        const pointLight1 = new THREE.PointLight(0x00ffff, 1, 100);
+        pointLight1.position.set(5, 5, 5);
+        scene.add(pointLight1);
+
+        const pointLight2 = new THREE.PointLight(0xff00ff, 1, 100);
+        pointLight2.position.set(-5, -5, 5);
+        scene.add(pointLight2);
+
+        const pointLight3 = new THREE.PointLight(0x00ff00, 0.5, 100);
+        pointLight3.position.set(0, 0, -5);
+        scene.add(pointLight3);
+
+        // Mouse interaction
+        let mouseX = 0;
+        let mouseY = 0;
+        let targetX = 0;
+        let targetY = 0;
+
+        const windowHalfX = window.innerWidth / 2;
+        const windowHalfY = window.innerHeight / 2;
+
+        document.addEventListener('mousemove', (event) => {
+            mouseX = (event.clientX - windowHalfX) * 0.001;
+            mouseY = (event.clientY - windowHalfY) * 0.001;
+        });
+
+        // Animation variables
+        let hue = 0;
+        const clock = new THREE.Clock();
+
+        // Animation loop
+        function animate() {
+            requestAnimationFrame(animate);
+
+            const elapsedTime = clock.getElapsedTime();
+
+            // Smooth mouse rotation
+            targetX = mouseX * 2;
+            targetY = mouseY * 2;
+
+            torusKnot.rotation.y += 0.005;
+            torusKnot.rotation.x += 0.003;
+            
+            // Mouse influence
+            torusKnot.rotation.y += 0.05 * (targetX - torusKnot.rotation.y);
+            torusKnot.rotation.x += 0.05 * (targetY - torusKnot.rotation.x);
+
+            // Color cycling
+            hue += 0.005;
+            const color = new THREE.Color(`hsl(${hue * 100}, 100%, 50%)`);
+            material.color = color;
+            material.emissive = new THREE.Color(`hsl(${hue * 100}, 100%, 20%)`);
+            
+            // Pulsing effect
+            const scale = 1 + Math.sin(elapsedTime * 2) * 0.05;
+            torusKnot.scale.set(scale, scale, scale);
+
+            // Rotate particles
+            particlesMesh.rotation.y = elapsedTime * 0.05;
+            particlesMesh.rotation.x = elapsedTime * 0.02;
+
+            // Move lights
+            pointLight1.position.x = Math.sin(elapsedTime) * 5;
+            pointLight1.position.y = Math.cos(elapsedTime) * 5;
+            
+            pointLight2.position.x = Math.cos(elapsedTime * 0.7) * 5;
+            pointLight2.position.y = Math.sin(elapsedTime * 0.7) * 5;
+
+            renderer.render(scene, camera);
+        }
+
+        animate();
+
+        // Handle window resize
+        window.addEventListener('resize', () => {
+            camera.aspect = window.innerWidth / window.innerHeight;
+            camera.updateProjectionMatrix();
+            renderer.setSize(window.innerWidth, window.innerHeight);
+        });
+
+        // Click to change color
+        document.addEventListener('click', () => {
+            hue += 0.5;
+        });
+    </script>
+</body>
+</html>
+```
+
+## Is file ko kaise use karna hai:
+
+1. **Step 1:** Upar diye gaye code ko copy karein
+2. **Step 2:** Notepad ya kisi bhi text editor ko open karein
+3. **Step 3:** Code ko paste karein aur file ko `animation.html` ke naam se save karein
+4. **Step 4:** Is file ko Chrome ya Firefox me open karein
+
+## Features jo isme hain:
+
+| Feature | Description |
+|---------|-------------|
+| 🎨 **Color Cycling** | Colors apne aap badalte rehte hain |
+| 🖱️ **Mouse Interaction** | Mouse hilein to object us taraf dekhega |
+| ✨ **Particle Background** | 2000+ particles background me |
+| 💫 **Pulsing Effect** | Object thoda expand-contract hota hai |
+| 🌈 **Neon Lights** | Cyan, Magenta, Green lights ghumte hain |
+| 🔄 **Wireframe Effect** | Thoda mesh dikhega upar |
+
+**Bada karne ke liye:** F11 press karke fullscreen mode me dekhein!
+
+Koi bhi change chahiye to batayein! 🚀
