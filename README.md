@@ -19,18 +19,19 @@ I craft elegant solutions to complex problems. Passionate about building excepti
 
 ---
 
-## 🎮 Interactive Snake Game
+## 🌟 Professional Portfolio
 
-**Try my Matrix-style Snake game below!** Click to play:
+### ✨ View My Complete Portfolio
 
-[![Matrix Snake Game](https://img.shields.io/badge/🎮%20Play%20Snake%20Game-Matrix%20Green-brightgreen?style=for-the-badge&logo=github)](https://raw.githubusercontent.com/r4z4pro/r4z4pro/main/snake-game.html)
+[![Professional Portfolio](https://img.shields.io/badge/🌐%20View%20Professional%20Portfolio-Click%20Here-00ff00?style=for-the-badge&logo=github)](https://raw.githubusercontent.com/r4z4pro/r4z4pro/main/portfolio.html)
 
 **Features:**
-- 🟢 Authentic Matrix cyberpunk aesthetic with glowing effects
-- ⚡ 4 difficulty levels (Easy → Insane)
-- 📊 Score tracking & high score persistence
-- 🎯 Smooth animations & particle effects
-- 📱 Fully responsive design
+- 🎨 Modern cyberpunk design with Matrix aesthetic
+- 📱 Fully responsive and interactive
+- 🛠️ Complete tech stack showcase
+- 💼 Services & expertise display
+- 📊 Project portfolio
+- 📞 Direct contact information
 
 ---
 
@@ -67,7 +68,7 @@ I craft elegant solutions to complex problems. Passionate about building excepti
 │ 🏗️  Software Architecture                                   │
 │    Designing scalable and maintainable systems              │
 ├─────────────────────────────────────────────────────────────┤
-│ 🔍 Problem Solving                                          │
+│ 🔍 Problem Solving & Bug Fixing                             │
 │    Debugging complex issues & optimizing performance        │
 ├─────────────────────────────────────────────────────────────┤
 │ 📚 Technical Consultation                                   │
@@ -76,16 +77,6 @@ I craft elegant solutions to complex problems. Passionate about building excepti
 │ 🎨 UI/UX Implementation                                     │
 │    Creating beautiful and intuitive user interfaces         │
 └─────────────────────────────────────────────────────────────┘
-```
-
----
-
-## 📊 GitHub Stats
-
-```
-Total Commits  : Building knowledge through consistent coding
-Active Projects: Always learning & creating new things
-Code Quality   : Clean code, well-documented solutions
 ```
 
 ---
@@ -99,7 +90,21 @@ Code Quality   : Clean code, well-documented solutions
 | **Database Design** | ⭐⭐⭐⭐☆ | 4+ years |
 | **API Development** | ⭐⭐⭐⭐⭐ | 5+ years |
 | **System Architecture** | ⭐⭐⭐⭐☆ | 3+ years |
+| **Bug Fixing & Debugging** | ⭐⭐⭐⭐⭐ | 5+ years |
 | **DevOps & Deployment** | ⭐⭐⭐⭐☆ | 3+ years |
+
+---
+
+## 📫 Connect With Me
+
+### Contact Information
+
+| Channel | Details |
+|---------|---------|
+| 📧 **Email** | [thirdm898@gmail.com](mailto:thirdm898@gmail.com) |
+| 📱 **Phone** | [+92 300 1037857](tel:+923001037857) |
+| 🔗 **LinkedIn** | [Connect with me](https://www.linkedin.com/in/raza-mukhtar-53b759310/) |
+| 💻 **GitHub** | [github.com/r4z4pro](https://github.com/r4z4pro) |
 
 ---
 
@@ -114,35 +119,13 @@ Code Quality   : Clean code, well-documented solutions
 
 ---
 
-## 📫 Let's Connect!
+## ✨ Fun Facts
 
-I'm always open to exciting projects, collaborations, and new opportunities. Feel free to reach out!
-
-| Channel | Link |
-|---------|------|
-| 📧 **Email** | [Get in touch](mailto:contact@example.com) |
-| 🔗 **LinkedIn** | [Connect with me](#) |
-| 🐦 **Twitter** | [Follow me](#) |
-| 💼 **Portfolio** | [View my work](#) |
-
----
-
-## ✨ Featured Projects
-
-### 🎮 Matrix Snake Game
-An interactive, professional-grade snake game with Matrix aesthetic.
-- Features: Difficulty levels, high score tracking, smooth animations
-- **[Play Now](https://raw.githubusercontent.com/r4z4pro/r4z4pro/main/snake-game.html)** | **[View Code](./snake-game.html)**
-
----
-
-## 📝 Fun Facts
-
-- 🎮 I love building interactive games and experiences
 - 💻 I believe in writing clean, readable code
 - 🔍 I'm a detail-oriented developer who loves debugging
 - 🚀 Always excited about learning new technologies
 - 🤝 I enjoy collaborating with creative teams
+- 🎨 Passionate about building beautiful user experiences
 
 ---
 
@@ -162,5 +145,7 @@ An interactive, professional-grade snake game with Matrix aesthetic.
 ![Visitors](https://visitor-badge.laobi.icu/badge?page_id=r4z4pro.r4z4pro)
 
 *Made with ❤️ by Raza Ali*
+
+**Email:** thirdm898@gmail.com | **Phone:** +92 300 1037857 | **LinkedIn:** [Connect](https://www.linkedin.com/in/raza-mukhtar-53b759310/)
 
 </div>
