@@ -1,19 +1,25 @@
 # 👋 Hey, I'm Raza Ali
 
 ```
-  ██████╗ █████╗ ███████╗███████╗    ██╗     ███╗   ██╗███████╗████████╗███████╗██╗   ██╗██╗███████╗████████╗███████╗██████╗ 
- ██╔════╝██╔══██╗██╔════╝██╔════╝    ██║     ████╗  ██║██╔════╝╚══██╔══╝██╔════╝██║   ██║██║██╔════╝╚══██╔══╝██╔════╝██╔══██╗
- ██║     ███████║███████╗█████╗      ██║     ██╔██╗ ██║█████╗     ██║   █████╗  ██║   ██║██║█████╗     ██║   █████╗  ██║  ██║
- ██║     ██╔══██║╚════██║██╔══╝      ██║     ██║╚██╗██║██╔══╝     ██║   ██╔══╝  ██║   ██║██║██╔══╝     ██║   ██╔══╝  ██║  ██║
- ╚██████╗██║  ██║███████║███████╗    ███████╗██║ ╚████║███████╗   ██║   ███████╗╚██████╔╝██║███████╗   ██║   ███████╗██████╔╝
-  ╚═════╝╚═╝  ╚═╝╚══════╝╚══════╝    ╚══════╝╚═╝  ╚═══╝╚══════╝   ╚═╝   ╚══════╝ ╚═════╝ ╚═╝╚══════╝   ╚═╝   ╚══════╝╚═════╝ 
+ ████████████████████████████████████████████████████████████████████████████████
+ █                                                                              █
+ █    ██████╗ ██████╗  ██████╗        ██████╗ ███████╗██╗   ██╗███████╗██╗     █
+ █    ██╔══██╗██╔══██╗██╔═══██╗       ██╔══██╗██╔════╝██║   ██║██╔════╝██║     █
+ █    ██████╔╝██████╔╝██║   ██║       ██║  ██║█████╗  ██║   ██║█████╗  ██║     █
+ █    ██╔═══╝ ██╔══██╗██║   ██║       ██║  ██║██╔══╝  ╚██╗ ██╔╝██╔══╝  ██║     █
+ █    ██║     ██║  ██║╚██████╔╝       ██████╔╝███████╗ ╚████╔╝ ███████╗███████╗█
+ █    ╚═╝     ╚═╝  ╚═╝ ╚═════╝        ╚═════╝ ╚══════╝  ╚═══╝  ╚══════╝╚══════╝█
+ █                                                                              █
+ █                 PROFESSIONAL FULL STACK DEVELOPER                           █
+ █                                                                              █
+ ████████████████████████████████████████████████████████████████████████████████
 ```
 
 ---
 
 ## 🎯 About Me
 
-💻 **Full Stack Developer** | 🚀 **Software Engineer** | 🎨 **Code Artist**
+💻 **Professional Full Stack Developer** | 🚀 **Senior Software Engineer** | 🎨 **Code Artist**
 
 I craft elegant solutions to complex problems. Passionate about building exceptional digital experiences and turning ideas into reality through clean, efficient code.
 
@@ -28,6 +34,7 @@ I craft elegant solutions to complex problems. Passionate about building excepti
 **Features:**
 - 🎨 Modern cyberpunk design with Matrix aesthetic
 - 📱 Fully responsive and interactive
+- 🏆 Complete achievements & badges showcase
 - 🛠️ Complete tech stack showcase
 - 💼 Services & expertise display
 - 📊 Project portfolio
